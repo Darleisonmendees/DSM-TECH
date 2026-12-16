@@ -1,0 +1,13 @@
+COMO GERAR O APK (sem instalar nada no computador)
+
+1) Crie uma conta grátis em github.com e clique em "New repository". Nome: rdc-priner (pode deixar Private). Marque "Add a README".
+2) No repositório: Add file > Upload files. Arraste TUDO desta pasta (www, assets, package.json, capacitor.config.json). Clique "Commit changes".
+3) A pasta escondida ".github" talvez não suba no arrastar. Se não subir: Add file > Create new file, no nome digite
+      .github/workflows/apk.yml
+   e cole dentro o texto do arquivo apk.yml. Clique "Commit changes".
+4) Vá na aba "Actions" > "Gerar APK" > "Run workflow". Espere de 5 a 10 minutos (bolinha verde = pronto).
+5) Clique na execução concluída e, no fim da página, em "Artifacts", baixe "RDC-Priner-APK".
+6) Descompacte: dentro está o app-debug.apk. Mande para o celular (WhatsApp, e-mail, cabo).
+7) No celular, abra o arquivo e permita "Instalar apps desconhecidos" quando pedir.
+
+Para atualizar o app depois: troque o arquivo www/index.html no GitHub e rode "Gerar APK" de novo.
